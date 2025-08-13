@@ -1,90 +1,187 @@
-# Movie Recommendation System
+# Company Profile Page - High Fidelity Wireframe
 
-This project is a movie recommendation system built with Streamlit and powered by a machine learning model. It recommends movies based on a selected title using cosine similarity and displays movie posters fetched from the TMDB API.
->YouTube tutorial [HERE](https://youtu.be/i-B_I2DGIAI)
+A modern, responsive web application wireframe for a recruitment CRM company profile page, built with HTML, CSS, and JavaScript.
 
->Dataset is [HERE](https://www.kaggle.com/datasets/tmdb/tmdb-movie-metadata)
+## 🎯 Overview
 
->Some files are not available on GitHub due to the large file size. you can get it [HERE](https://huggingface.co/sujoy0011/Movie-Recommendation-System/tree/main)
+This project implements a high-fidelity wireframe for a company profile page with the following specifications:
+- **Frame Size**: 1440px width × 1024px height (desktop app resolution)
+- **Design System**: Modern, clean interface with Inter font family
+- **Color Scheme**: Primary brand color #0052CC with supporting grays and semantic colors
+- **Responsive**: Mobile-first approach with breakpoints for different screen sizes
 
-## Table of Contents
+## 🚀 Features
 
-- [Overview](#overview)
-- [Theory of Recommendation Systems](#theory-of-recommendation-systems)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Dataset](#dataset)
-- [Model](#model)
-- [Results](#results)
-- [Contributing](#contributing)
-- [License](#license)
+### 1. Sticky Header (80px height)
+- Company logo (40×40px) with company name
+- Quick action buttons: Log Call, Add Job, Send Email, Add Note
+- Responsive design with proper spacing
 
-## Overview
+### 2. Sticky Tabs Navigation (48px height)
+- Six main sections: Overview, Jobs, Contacts, Candidates, Activities, Notes
+- Active tab indication with underline and primary color
+- Smooth transitions and hover effects
 
-The movie recommendation system helps users discover movies similar to their favorites. By selecting a movie from the list, users receive a list of top 10 recommended movies along with their posters. This project leverages machine learning techniques to analyze the features of movies and find similarities between them. It uses the TMDB API to fetch and display movie posters, enhancing the user experience by providing visual context for the recommendations. The system is built with Streamlit, providing an interactive and user-friendly interface for users to explore movie recommendations easily.
+### 3. Overview Tab Layout
+- **Left Column (960px)**: Open Jobs and Recent Activity cards
+- **Right Column (400px)**: Company Info, Key Contacts, and Upcoming Tasks
+- Grid layout with 24px gutter spacing
 
-## Theory of Recommendation Systems
+### 4. Interactive Components
+- **Floating Action Button (FAB)**: 56×56px circle with expandable menu
+- **Status Badges**: Color-coded for different states (Active, Pending, etc.)
+- **Filter Chips**: Interactive filtering for activities and content
+- **Hover Effects**: Subtle animations for better user experience
 
-### What is a Recommendation System?
+### 5. Additional Tabs
+- **Jobs Tab**: Table layout with job listings and actions
+- **Contacts Tab**: List view with contact details and quick actions
+- **Candidates Tab**: Grid cards showing candidate information
+- **Activities Tab**: Full timeline with date grouping
+- **Notes Tab**: Sticky note-style layout
 
-A recommendation system is a subclass of information filtering systems that seek to predict the rating or preference a user would give to an item. They are widely used in various applications like movie recommendations, product recommendations, and content recommendations.
+## 🎨 Design System
 
-### Types of Recommendation Systems
+### Colors
+- **Primary**: #0052CC (brand blue)
+- **Background**: #F7F8FA (light gray)
+- **Text Primary**: #1F2937 (dark gray)
+- **Text Secondary**: #6B7280 (medium gray)
+- **Borders**: #E5E7EB (light gray)
 
-1. **Content-Based Filtering**: This method recommends items similar to those a user liked in the past. It relies on the attributes of the items and a profile of the user's preferences.
+### Typography
+- **Font Family**: Inter (with system font fallbacks)
+- **Font Weights**: 400 (regular), 500 (medium), 600 (semibold), 700 (bold)
+- **Sizes**: 12px, 14px, 16px, 18px, 20px, 24px
 
-2. **Collaborative Filtering**: This method recommends items based on the preferences of similar users. It doesn't require the attributes of the items and instead focuses on user-item interactions.
+### Spacing
+- **Base Unit**: 4px
+- **Card Padding**: 16px
+- **Section Gaps**: 24px
+- **Component Gaps**: 8px, 12px, 16px
 
-3. **Hybrid Methods**: These methods combine content-based and collaborative filtering to provide more accurate recommendations.
-   
-    ![The-recommendation-system-types](https://github.com/user-attachments/assets/b08f4f84-9210-4dfb-9734-860b353a3da7)
+## 📱 Responsive Design
 
-### Cosine Similarity
+The application is fully responsive with breakpoints at:
+- **Desktop**: 1200px+ (full layout)
+- **Tablet**: 768px - 1199px (adjusted grid)
+- **Mobile**: 480px - 767px (stacked layout)
+- **Small Mobile**: <480px (optimized for small screens)
 
-In this project, we use cosine similarity to measure the similarity between movie titles. Cosine similarity is a metric used to measure how similar two vectors are. It is calculated as the cosine of the angle between two vectors projected in a multi-dimensional space. For movie recommendation, the vectors represent movie features, and the similarity score indicates how alike two movies are.
+## 🛠️ Technical Implementation
 
-## Installation
+### File Structure
+```
+├── index.html          # Main HTML structure
+├── styles.css          # Complete CSS styling
+├── script.js           # JavaScript functionality
+└── README.md           # Project documentation
+```
 
-1. Clone the repository:
-    ```bash
-    git clone https://github.com/your-username/movie-recommendation-system.git
-    cd movie-recommendation-system
-    ```
+### Key Features
+- **Semantic HTML5**: Proper structure and accessibility
+- **CSS Grid & Flexbox**: Modern layout techniques
+- **Vanilla JavaScript**: No dependencies, lightweight
+- **Font Awesome Icons**: Comprehensive icon set
+- **Google Fonts**: Inter font family
 
-2. Install the required packages:
-    ```bash
-    pip install -r requirements.txt
-    ```
+### Interactive Elements
+- Tab switching with smooth transitions
+- Floating action button with expandable menu
+- Filter chips for content filtering
+- Hover effects and animations
+- Click handlers for all interactive elements
+- Notification system for user feedback
 
-## Usage
+## 🚀 Getting Started
 
-1. Run the Streamlit app:
-    ```bash
-    streamlit run app.py
-    ```
+### Prerequisites
+- Modern web browser (Chrome, Firefox, Safari, Edge)
+- No additional dependencies required
 
-2. Open your web browser and go to `http://localhost:8501`.
+### Installation
+1. Clone or download the project files
+2. Open `index.html` in your web browser
+3. The application will load immediately
 
-3. Select a movie from the dropdown list and click "Recommend" to get the top 10 recommended movies along with their posters.
+### Development
+To modify the application:
+1. Edit `index.html` for structure changes
+2. Modify `styles.css` for styling updates
+3. Update `script.js` for functionality changes
 
-## Dataset
+## 🎯 Usage
 
-The dataset used for this project contains information about movies, including their titles and IDs. It is processed and stored in `movie_data.pkl`. The dataset is used to calculate the cosine similarity between movies.
+### Navigation
+- Click on tabs to switch between different sections
+- Use the floating action button (bottom-right) to access quick actions
+- Hover over elements to see tooltips and interactive states
 
-## Model
+### Interactions
+- **Quick Actions**: Click header buttons for immediate actions
+- **Add Buttons**: Click to open forms (simulated with notifications)
+- **Filter Chips**: Click to filter content by type
+- **Contact Actions**: Use call/email buttons for quick communication
+- **Table Actions**: Edit/delete buttons for job management
 
-The model for recommending movies is based on cosine similarity. Cosine similarity is used to measure the similarity between movie titles. The model computes the similarity scores and suggests the top 10 similar movies based on the selected movie title.
+### Keyboard Navigation
+- **Tab**: Navigate between interactive elements
+- **Enter/Space**: Activate buttons and links
+- **Escape**: Close floating action menu
 
-## Results
+## 🔧 Customization
 
-The system provides the top 10 recommended movies for any selected movie title. It also fetches and displays the posters of these recommended movies using the TMDB API.
+### Colors
+Update the CSS custom properties in `styles.css`:
+```css
+:root {
+    --primary-color: #0052CC;
+    --background-color: #F7F8FA;
+    --text-primary: #1F2937;
+    --text-secondary: #6B7280;
+}
+```
 
-![Screenshot 2024-07-12 103743](https://github.com/user-attachments/assets/fbc357a1-a6e6-472a-892b-95fe96767743)
+### Content
+- Replace placeholder text in `index.html`
+- Update company information and contact details
+- Modify job listings and candidate data
 
-## Contributing
+### Styling
+- Adjust card heights and spacing in `styles.css`
+- Modify border radius and shadows for different visual styles
+- Update typography scales and font weights
 
-Contributions are welcome! Please open an issue or submit a pull request for any improvements or bug fixes.
+## 📊 Browser Support
 
-## License
+- **Chrome**: 60+
+- **Firefox**: 55+
+- **Safari**: 12+
+- **Edge**: 79+
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+## 🤝 Contributing
+
+1. Fork the project
+2. Create a feature branch
+3. Make your changes
+4. Test across different browsers
+5. Submit a pull request
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
+
+## 🎨 Design Credits
+
+- **Icons**: Font Awesome 6.0
+- **Typography**: Inter font family by Google Fonts
+- **Design System**: Inspired by modern CRM interfaces
+- **Color Palette**: Tailwind CSS color system
+
+## 📞 Support
+
+For questions or support, please refer to the project documentation or create an issue in the repository.
+
+---
+
+**Built with ❤️ for modern web applications**
